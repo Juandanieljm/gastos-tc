@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Gastos TC</title>
+
+  <!-- Modo pantalla completa nativa en iOS -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Gastos TC">
+
+  <!-- Color de fondo según el tema del iPhone (evita destellos blancos) -->
+  <meta name="theme-color" content="#eef0f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+
+  <!-- Tu ícono personalizado (1024x1024 px) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="icon.png">
+  <link rel="icon" type="image/png" href="icon.png">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #eef0f5;
+    }
+    @media (prefers-color-scheme: dark) {
+      html, body { background: #0b0d12; }
+    }
+    iframe {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      border: 0;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbzKNGwItM9-9w3SudFAOPedaBwg4RurZCD1GD74jnsHaorbZm8M1uB9KG5u_t8latVa_w/exec"
+    allow="clipboard-write; web-share"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</body>
+</html>
