@@ -10,11 +10,39 @@
   <link rel="apple-touch-icon" sizes="180x180" href="icon.png">
   <link rel="icon" type="image/png" href="icon.png">
   <style>
-    html, body { margin: 0; height: 100%; background: #0b0d12; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      background: #0b0d12;
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+    }
+    .card { max-width: 320px; }
+    img { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 18px; box-shadow: 0 12px 30px rgba(0,0,0,.5); }
+    h1 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+    p { font-size: 14px; color: #94a3b8; line-height: 1.5; margin-bottom: 22px; }
+    a { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; padding: 12px 22px; border-radius: 12px; }
   </style>
   <script>
-    location.replace("https://script.google.com/macros/s/AKfycbzKNGwItM9-9w3SudFAOPedaBwg4RurZCD1GD74jnsHaorbZm8M1uB9KG5u_t8latVa_w/exec");
+    const URL_APP = "https://script.google.com/macros/s/AKfycbzKNGwItM9-9w3SudFAOPedaBwg4RurZCD1GD74jnsHaorbZm8M1uB9KG5u_t8latVa_w/exec";
+    // Solo redirige automáticamente si se abrió desde el ícono de inicio (pantalla completa)
+    if (window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches) {
+      location.replace(URL_APP);
+    }
   </script>
 </head>
-<body></body>
+<body>
+  <div class="card">
+    <img src="icon.png" alt="Gastos TC">
+    <h1>Gastos TC</h1>
+    <p>Toca <b>Compartir</b> abajo y luego <b>Agregar a pantalla de inicio</b> para instalar la app con este ícono.</p>
+    <a id="btnAbrir" href="#">Abrir directamente</a>
+  </div>
+  <script>document.getElementById('btnAbrir').href = URL_APP;</script>
+</body>
 </html>
