@@ -15,7 +15,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="icon.png">
   <link rel="icon" type="image/png" href="icon.png">
 
-  <style>
+<style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
       width: 100%;
@@ -30,10 +30,10 @@
       position: fixed;
       top: 0;
       left: 0;
-      right: 0;
-      bottom: 0;
-      width: 100%;
-      height: calc(100% + env(safe-area-inset-bottom, 0px));
+      width: 100vw;
+      height: 100vh;
+      height: calc(100vh + env(safe-area-inset-bottom, 34px));
+      height: 100lvh;
       border: 0;
       display: block;
     }
